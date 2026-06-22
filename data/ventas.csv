@@ -1,0 +1,36 @@
+fecha,producto,categoria,unidades,precio_unitario,coste_unitario,region,canal
+2025-01-03,Sensor IoT Pro,Hardware,12,149.99,78.50,Madrid,Web
+2025-01-05,Licencia Analytics,Software,5,299.00,0.00,Barcelona,Web
+2025-01-07,Cable USB-C 2m,Accesorios,45,12.99,4.20,Madrid,Tienda
+2025-01-10,Sensor IoT Pro,Hardware,8,149.99,78.50,Valencia,Web
+2025-01-12,Soporte técnico anual,Servicios,3,499.00,120.00,Madrid,Web
+2025-01-15,Licencia Analytics,Software,2,299.00,0.00,Sevilla,Tienda
+2025-01-18,Hub USB 7 puertos,Accesorios,20,34.99,15.00,Barcelona,Web
+2025-01-22,Sensor IoT Lite,Hardware,30,79.99,42.00,Madrid,Tienda
+2025-01-25,Licencia Analytics,Software,,299.00,0.00,Valencia,Web
+2025-02-01,Sensor IoT Pro,Hardware,15,149.99,78.50,Barcelona,Web
+2025-02-03,Cable USB-C 2m,Accesorios,60,12.99,4.20,Madrid,Web
+2025-02-06,Soporte técnico anual,Servicios,1,499.00,120.00,Sevilla,Tienda
+2025-02-10,Hub USB 7 puertos,Accesorios,25,34.99,15.00,Valencia,Web
+2025-02-14,Sensor IoT Pro,Hardware,10,149.99,78.50,Madrid,Tienda
+2025-02-17,Licencia Analytics,Software,8,299.00,0.00,Barcelona,Web
+2025-02-20,Sensor IoT Lite,Hardware,,79.99,42.00,Sevilla,Web
+2025-02-25,Cable USB-C 2m,Accesorios,55,12.99,4.20,Madrid,Tienda
+2025-03-01,Sensor IoT Pro,Hardware,22,149.99,78.50,Valencia,Web
+2025-03-05,Licencia Analytics,Software,6,299.00,0.00,Madrid,Web
+2025-03-08,Soporte técnico anual,Servicios,4,499.00,120.00,Barcelona,Tienda
+2025-03-12,Hub USB 7 puertos,Accesorios,18,,15.00,Madrid,Web
+2025-03-15,Sensor IoT Lite,Hardware,35,79.99,42.00,Sevilla,Web
+2025-03-18,Cable USB-C 2m,Accesorios,40,12.99,4.20,Valencia,Tienda
+2025-03-22,Sensor IoT Pro,Hardware,14,149.99,78.50,Madrid,Web
+2025-03-25,Licencia Analytics,Software,3,299.00,0.00,Barcelona,Web
+2025-03-28,Soporte técnico anual,Servicios,2,499.00,120.00,Valencia,Web
+2025-04-02,Sensor IoT Pro,Hardware,18,149.99,78.50,Madrid,Tienda
+2025-04-05,Hub USB 7 puertos,Accesorios,30,34.99,15.00,Sevilla,Web
+2025-04-09,Licencia Analytics,Software,10,299.00,0.00,Madrid,Web
+2025-04-12,Sensor IoT Lite,Hardware,28,79.99,42.00,Barcelona,Tienda
+2025-04-15,Cable USB-C 2m,Accesorios,70,12.99,4.20,Valencia,Web
+2025-04-18,Sensor IoT Pro,Hardware,6,149.99,78.50,Sevilla,Web
+2025-04-22,Soporte técnico anual,Servicios,,499.00,120.00,Madrid,Tienda
+2025-04-25,Licencia Analytics,Software,4,299.00,0.00,Valencia,Web
+2025-04-28,Hub USB 7 puertos,Accesorios,15,34.99,15.00,Barcelona,Web
